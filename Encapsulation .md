@@ -20,10 +20,32 @@ To implement **Encapsulation** in Python by defining a class `Rectangle` with **
 4. **Instantiate the Object**:
    - Create an object of the `Rectangle` class to trigger the constructor.
 
+## 💻 PROGRAM
+
+```python
+class Rectangle:
+    def __init__(self, length=10, breadth=5):
+        self.__length = length
+        self.__breadth = breadth
+        print(f"Length: {self.__length}")
+        print(f"Breadth: {self.__breadth}")
+
+rect = Rectangle()
+
+```
+
 ---
 
-## 💻 Program
+## 📤 OUTPUT
 
-## Output
+```text
+Length: 10
+Breadth: 5
 
-## Result
+```
+
+---
+
+## ✅ RESULT
+
+Thus, encapsulation in Python was successfully implemented by defining the `Rectangle` class with private member variables `__length` and `__breadth`, and accessing them from within the class to display the output correctly.
